@@ -2,9 +2,11 @@
 
 **esp32c5 + ov5640 analog VTX**
 
-[Video: received analog video on Skyzone 03O FPV glasses](doc/video.mp4)
-
 Sends the picture of the OV5640 in colour as PAL, with a prototype of an OSD. Proof of concept project, no practical usage. Cheap FPV AIO camera can do the same. It will not be developed further.
+
+https://github.com/user-attachments/assets/c27da1ff-d6dd-48c9-98da-57d1f20367a5
+
+*Video: received analog video on Skyzone 03O FPV glasses*
 
 Master branch uses the sample player of the radio: the processor calculates I/Q samples, and the radio plays them from memory by itself, 40 million per second. The `freq-player` branch writes every pixel to a frequency register instead; [the difference](#compared-with-the-freq-player-branch) is below.
 
