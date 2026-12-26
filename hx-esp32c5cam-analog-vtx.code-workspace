@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"*.h": "cpp",
+			"*.ld": "plaintext"
+		},
+		"search.exclude": {
+			"**/.pio": true,
+			"**/backup": true
+		}
+	}
+}
