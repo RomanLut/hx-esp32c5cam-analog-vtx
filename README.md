@@ -96,6 +96,18 @@ The transmitter turns on by itself after every start, so connect the antenna bef
 | `bench` | Compares the fast sample loop with the plain one and measures both it and the player. Only with the transmitter off. |
 | `reg 350b`, `reg 350b 10` | Reads or writes a register of the camera (hexadecimal). |
 
+### Console of the freq-player branch
+
+The same commands, except for `amplitude` and `bench`, which it does not have. `color off` also changes the pixels per line there, from 588 to 736. In addition:
+
+| Command | Meaning |
+| --- | --- |
+| `backoff 60` | Output power: 0 (full power) to 80 (weakest), in steps of 0.25 dB. After a start it is 60, 15 dB below full power. That is a few mW at most, estimated and not measured. |
+| `levels -23 -10` | Frequency of sync and black, in steps of about 154 kHz from the carrier. White is black + 31. These are the values after a start. |
+| `grab` | Sends one picture of the camera to the console, brightness only, half as wide, as raw bytes after a line `GRAB 294 288`. Only with the transmitter off, and only over UART0, not over the USB port of the chip. |
+
+The sections about output power and harmonics below are about the master branch.
+
 ## Output power
 
 **The firmware is set to about 6 mW by default** (`amplitude 100`). `amplitude` changes it until the next start:
