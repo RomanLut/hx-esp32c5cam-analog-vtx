@@ -25,7 +25,7 @@ The banks take 256 of the 384 KB, and everything else has to fit into the 128 KB
 
 ### Compared with the freq-player branch
 
-| | This branch | `freq-player` |
+| | Master branch | `freq-player` |
 | --- | --- | --- |
 | Pixels per line, colour | 684 | 588 |
 | Steps of brightness | 256. The phase adds up exactly, only the samples are rounded to 64 phases | 32 |
